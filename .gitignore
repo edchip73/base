@@ -1,0 +1,9 @@
+# Base documental privada; publica o codigo sem PDFs ou estrutura local
+/base_conhecimento/
+
+# Dependencias, cache e arquivos temporarios
+vendor/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
